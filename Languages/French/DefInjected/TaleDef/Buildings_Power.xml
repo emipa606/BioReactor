@@ -20,21 +20,21 @@
     <li>desc_sentence->[Quantity_adjphrase] filled BioReactor surround the scene.</li>
   -->
   <PutIntoBioReactor.rulePack.rulesStrings>
-    <li>tale_noun-&gt;[CARRIER_nameDef] plaçant [SLEEPER_nameDef] dans un bioréacteur</li>
-    <li>image-&gt;[CARRIER_nameFull] qui installe [SLEEPER_nameDef] dans un bioréacteur [circumstance_group]</li>
-    <li>image-&gt;[CARRIER_nameFull] qui ouvre un bioréacteur vide en soutenant [SLEEPER_nameDef] [circumstance_group]</li>
-    <li>image-&gt;[CARRIER_nameFull] qui enferme [SLEEPER_nameDef] dans un bioréacteur [circumstance_group]</li>
-    <li>image-&gt;[CARRIER_nameFull] qui s'éloigne pendant que [SLEEPER_nameDef] regarde à travers la paroi d'un bioréacteur [circumstance_group]</li>
-    <li>circumstance_phrase(p=3)-&gt;l'air [AdjectiveAny]</li>
-    <li>circumstance_phrase-&gt;en pleine réflexion</li>
-    <li>circumstance_phrase-&gt;le regard perdu au loin</li>
-    <li>circumstance_phrase-&gt;dans une tension palpable</li>
-    <li>desc_sentence-&gt;Des animaux ([Animal]) se reposent à proximité.</li>
-    <li>desc_sentence-&gt;Des ennemis ([Enemy]) approchent.</li>
-    <li>desc_sentence-&gt;[CARRIER_nameDef] respire la détermination.</li>
-    <li>desc_sentence-&gt;[SLEEPER_nameDef] est visiblement en mauvais état.</li>
-    <li>desc_sentence-&gt;[SLEEPER_nameDef] semble à bout de forces.</li>
-    <li>desc_sentence-&gt;Des bioréacteurs pleins entourent la scène.</li>
+    <li>tale_noun->[CARRIER_nameDef] plaçant [SLEEPER_nameDef] dans un bioréacteur</li>
+    <li>image->[CARRIER_nameFull] qui installe [SLEEPER_nameDef] dans un bioréacteur [circumstance_group]</li>
+    <li>image->[CARRIER_nameFull] qui ouvre un bioréacteur vide en soutenant [SLEEPER_nameDef] [circumstance_group]</li>
+    <li>image->[CARRIER_nameFull] qui enferme [SLEEPER_nameDef] dans un bioréacteur [circumstance_group]</li>
+    <li>image->[CARRIER_nameFull] qui s'éloigne pendant que [SLEEPER_nameDef] regarde à travers la paroi d'un bioréacteur [circumstance_group]</li>
+    <li>circumstance_phrase(p=3)->l'air [AdjectiveAny]</li>
+    <li>circumstance_phrase->en pleine réflexion</li>
+    <li>circumstance_phrase->le regard perdu au loin</li>
+    <li>circumstance_phrase->dans une tension palpable</li>
+    <li>desc_sentence->Des animaux ([Animal]) se reposent à proximité.</li>
+    <li>desc_sentence->Des ennemis ([Enemy]) approchent.</li>
+    <li>desc_sentence->[CARRIER_nameDef] respire la détermination.</li>
+    <li>desc_sentence->[SLEEPER_nameDef] est visiblement en mauvais état.</li>
+    <li>desc_sentence->[SLEEPER_nameDef] semble à bout de forces.</li>
+    <li>desc_sentence->Des bioréacteurs pleins entourent la scène.</li>
   </PutIntoBioReactor.rulePack.rulesStrings>
   <!-- EN: put into BioReactor -->
   <PutIntoBioReactor.label>placement dans un bioréacteur</PutIntoBioReactor.label>
@@ -56,20 +56,20 @@
     <li>desc_sentence->[Quantity_adjphrase] filled BioReactor surround the scene.</li>
   -->
   <EnteredBioReactor.rulePack.rulesStrings>
-    <li>tale_noun-&gt;[PAWN_nameDef] entrant dans un bioréacteur</li>
-    <li>image-&gt;[PAWN_nameFull] dans un bioréacteur [circumstance_group]</li>
-    <li>image-&gt;[PAWN_nameFull] qui ouvre un bioréacteur vide [circumstance_group]</li>
-    <li>image-&gt;[PAWN_nameFull] qui s'enferme dans un bioréacteur [circumstance_group]</li>
-    <li>image-&gt;[PAWN_nameFull] qui regarde, à travers la paroi d'un bioréacteur, un monde sur le point de disparaître [circumstance_group]</li>
-    <li>circumstance_phrase-&gt;l'air [AdjectiveAngsty]</li>
-    <li>circumstance_phrase-&gt;en pleine réflexion</li>
-    <li>circumstance_phrase-&gt;le regard perdu au loin</li>
-    <li>circumstance_phrase-&gt;en se parlant à voix basse</li>
-    <li>desc_sentence-&gt;Des animaux ([Animal]) se reposent à proximité.</li>
-    <li>desc_sentence-&gt;Des ennemis ([Enemy]) approchent.</li>
-    <li>desc_sentence-&gt;[PAWN_nameDef] respire la détermination.</li>
-    <li>desc_sentence-&gt;[PAWN_nameDef] est visiblement en mauvais état.</li>
-    <li>desc_sentence-&gt;Une aurore [Color] brille en arrière-plan.</li>
-    <li>desc_sentence-&gt;Des bioréacteurs pleins entourent la scène.</li>
+    <li>tale_noun->[PAWN_nameDef] entrant dans un bioréacteur</li>
+    <li>image->[PAWN_nameFull] dans un bioréacteur [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] qui ouvre un bioréacteur vide [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] qui s'enferme dans un bioréacteur [circumstance_group]</li>
+    <li>image->[PAWN_nameFull] qui regarde, à travers la paroi d'un bioréacteur, un monde sur le point de disparaître [circumstance_group]</li>
+    <li>circumstance_phrase->l'air [AdjectiveAngsty]</li>
+    <li>circumstance_phrase->en pleine réflexion</li>
+    <li>circumstance_phrase->le regard perdu au loin</li>
+    <li>circumstance_phrase->en se parlant à voix basse</li>
+    <li>desc_sentence->Des animaux ([Animal]) se reposent à proximité.</li>
+    <li>desc_sentence->Des ennemis ([Enemy]) approchent.</li>
+    <li>desc_sentence->[PAWN_nameDef] respire la détermination.</li>
+    <li>desc_sentence->[PAWN_nameDef] est visiblement en mauvais état.</li>
+    <li>desc_sentence->Une aurore [Color] brille en arrière-plan.</li>
+    <li>desc_sentence->Des bioréacteurs pleins entourent la scène.</li>
   </EnteredBioReactor.rulePack.rulesStrings>
 </LanguageData>
